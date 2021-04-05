@@ -1,0 +1,19 @@
+name: Battlepass
+version: ${project.version}
+main: me.nucker.battlepass.Battlepass
+api-version: 1.16
+prefix: Battlepass
+load: STARTUP
+authors: [ Nucker ]
+description: Battlepass plugin
+website: nucker.me
+commands:
+  battlepass:
+    ussage: /<command>
+    description: Opens battlepass gui
+  debug:
+    ussage: /<command>
+    description: Debug command
+  battlepassreload:
+    ussage: /<command>
+    description: Reloads all configs
